@@ -1,0 +1,49 @@
+# BATIVIA.Sarl
+
+> Société de Bâtiment, Travaux et Installations Industrielles (SARL), basée à San Pedro, Côte d’Ivoire : bâtiment et travaux publics, installations techniques et industrie.
+
+Zones d’intervention : San Pedro, Abidjan, Yamoussoukro et d’autres villes de Côte d’Ivoire.
+
+## Contact
+
+- Téléphone : +225 07 59 16 30 16
+- WhatsApp : https://wa.me/2250759163016?text=Bonjour%20BATIVIA.Sarl%2C%0AJe%20souhaite%20un%20devis%20pour%20%3A%0APrestation%20%3A%0ALieu%20du%20chantier%20%3A
+- Demander un devis : http://127.0.0.1:8765/contact?type=devis
+
+## Prestations
+
+- [BTP & Construction](http://127.0.0.1:8765/prestations/btp-construction) : Construction neuve, Rénovation urbaine, Rénovation industrielle, Aménagement intérieur, VRD et Travaux publics
+- [Installations techniques](http://127.0.0.1:8765/prestations/installations-techniques) : Installations techniques, Maintenance BTP, Étude et suivi de chantier
+- [Industriel](http://127.0.0.1:8765/prestations/industriel) : Mécanique industrielle, Électricité industrielle, Soudure / Chaudronnerie
+
+## Pages
+
+- [Accueil](http://127.0.0.1:8765)
+- [À propos](http://127.0.0.1:8765/a-propos)
+- [Nos prestations](http://127.0.0.1:8765/prestations)
+- [BTP & Construction](http://127.0.0.1:8765/prestations/btp-construction)
+- [Construction neuve](http://127.0.0.1:8765/prestations/btp-construction/construction-neuve)
+- [Rénovation urbaine](http://127.0.0.1:8765/prestations/btp-construction/renovation-urbaine)
+- [Rénovation industrielle](http://127.0.0.1:8765/prestations/btp-construction/renovation-industrielle)
+- [Aménagement intérieur](http://127.0.0.1:8765/prestations/btp-construction/amenagement-interieur)
+- [VRD et Travaux publics](http://127.0.0.1:8765/prestations/btp-construction/vrd-et-travaux-publics)
+- [Installations techniques](http://127.0.0.1:8765/prestations/installations-techniques)
+- [Installations techniques](http://127.0.0.1:8765/prestations/installations-techniques/installations-techniques)
+- [Maintenance BTP](http://127.0.0.1:8765/prestations/installations-techniques/maintenance-btp)
+- [Étude et suivi de chantier](http://127.0.0.1:8765/prestations/installations-techniques/etude-et-suivi-de-chantier)
+- [Industriel](http://127.0.0.1:8765/prestations/industriel)
+- [Mécanique industrielle](http://127.0.0.1:8765/prestations/industriel/mecanique-industrielle)
+- [Électricité industrielle](http://127.0.0.1:8765/prestations/industriel/electricite-industrielle)
+- [Soudure / Chaudronnerie](http://127.0.0.1:8765/prestations/industriel/soudure-chaudronnerie)
+- [Galerie](http://127.0.0.1:8765/galerie)
+- [Téléchargements](http://127.0.0.1:8765/telechargements)
+- [Préparer son chantier](http://127.0.0.1:8765/telechargements/preparer-son-chantier)
+- [Questions fréquentes](http://127.0.0.1:8765/faq)
+- [Contact et devis](http://127.0.0.1:8765/contact)
+- [Mentions légales](http://127.0.0.1:8765/mentions-legales)
+- [Politique de confidentialité](http://127.0.0.1:8765/politique-de-confidentialite)
+- [Gérer les cookies](http://127.0.0.1:8765/gerer-les-cookies)
+
+## Données
+
+- [Prestations au format JSON](http://127.0.0.1:8765/prestations.json)

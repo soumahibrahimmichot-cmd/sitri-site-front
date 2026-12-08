@@ -1,0 +1,1 @@
+var e=`(max-width: 63.99rem) 400px, 100vw`;export{e as t};

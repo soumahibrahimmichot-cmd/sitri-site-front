@@ -1,0 +1,1 @@
+import{R as e,T as t,_ as n,f as r,p as i,w as a}from"./app-CDWswHbD.js";var o={class:`texte`},s={__name:`Paragraphs`,props:{text:{type:String,default:``}},setup(s){let c=s,l=i(()=>(c.text??``).split(/\r?\n\s*\r?\n/).filter(Boolean));return(i,s)=>(a(),n(`div`,o,[(a(!0),n(r,null,t(l.value,(t,r)=>(a(),n(`p`,{key:r},e(t),1))),128))]))}};export{s as t};

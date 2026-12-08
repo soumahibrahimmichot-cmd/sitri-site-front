@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head><meta name="robots" content="noindex"><script>
+(function(){var B='/sitri-site-front';
+// adresses construites en JavaScript : on les replace sous le dossier du site
+function fix(u){return u&&u[0]==='/'&&u[1]!=='/'&&u!==B&&u.indexOf(B+'/')!==0?B+u:u;}
+function node(n){if(n.nodeType!==1)return;['src','poster'].forEach(function(k){var v=n.getAttribute(k),f=fix(v);if(v&&f!==v)n.setAttribute(k,f);});
+var s=n.getAttribute('srcset');if(s){var f=s.split(',').map(function(x){return fix(x.trim())}).join(', ');if(f!==s.trim())n.setAttribute('srcset',f);}
+var c=n.getAttribute('style');if(c&&c.indexOf('url(')>-1){var g=c.replace(/url\((["']?)(\/[^)"']*)/g,function(m,q,u){return 'url('+q+fix(u)});if(g!==c)n.setAttribute('style',g);}}
+new MutationObserver(function(l){l.forEach(function(m){if(m.type==='attributes')node(m.target);else m.addedNodes.forEach(function(n){node(n);if(n.querySelectorAll)n.querySelectorAll('[src],[srcset],[style],[poster]').forEach(node);});});})
+.observe(document.documentElement,{subtree:true,childList:true,attributes:true,attributeFilter:['src','srcset','style','poster']});
+addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a||a.target==='_blank'||e.ctrlKey||e.metaKey)return;
+var h=a.getAttribute('href');if(!h||h[0]!=='/'||h[1]==='/')return;e.preventDefault();e.stopImmediatePropagation();
+location.href=(h===B||h.indexOf(B+'/')===0)?h:B+h;},true);
+addEventListener('submit',function(e){e.preventDefault();e.stopImmediatePropagation();alert('Version de démonstration : ce formulaire n\u2019envoie rien.');},true);
+})();
+</script>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+        <title data-inertia>Préparer son chantier - BATIVIA.Sarl</title>
+        
+        <meta name="robots" content="index,follow">
+                    <meta name="description" content="Six repères pour construire, rénover ou entretenir, et demander un devis précis." data-inertia="description">
+            <meta property="og:description" content="Six repères pour construire, rénover ou entretenir, et demander un devis précis.">
+                            <link rel="canonical" href="/sitri-site-front/telechargements/preparer-son-chantier" data-inertia="canonical">
+            <meta property="og:type" content="website">
+            <meta property="og:locale" content="fr_FR">
+            <meta property="og:site_name" content="BATIVIA.Sarl">
+            <meta property="og:title" content="Préparer son chantier - BATIVIA.Sarl">
+            <meta property="og:url" content="/sitri-site-front/telechargements/preparer-son-chantier">
+            
+            <meta property="og:image" content="/sitri-site-front/images/brand/provisoire/couverture-guide.webp">
+            <meta property="og:image:alt" content="Préparer son chantier - BATIVIA.Sarl">
+            <meta name="twitter:card" content="summary_large_image">
+                                    <script type="application/ld+json">{"@context":"https:\/\/schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"\/sitri-site-front"},{"@type":"ListItem","position":2,"name":"Téléchargements","item":"\/sitri-site-front\/telechargements"},{"@type":"ListItem","position":3,"name":"Préparer son chantier","item":"\/sitri-site-front\/telechargements\/preparer-son-chantier"}]}]}</script>
+        
+        
+        <link rel="icon" href="/sitri-site-front/images/brand/provisoire/favicon.png">
+        <link rel="apple-touch-icon" href="/sitri-site-front/images/brand/provisoire/touch-icon.png">
+
+                    <meta name="theme-color" content="#0a1936">
+            
+                            <link rel="preload" as="font" type="font/woff2" crossorigin href="/sitri-site-front/build/assets/archivo-latin-wdth-normal-DY7AcnAa.woff2">
+                            <link rel="preload" as="font" type="font/woff2" crossorigin href="/sitri-site-front/build/assets/ibm-plex-sans-latin-wght-normal-IvpUvPa2.woff2">
+                    
+        
+        <script type="text/javascript" nonce="JtpxlATRVLYMUqXZuAOLpYsdR1S33DabMioJP6EV">const Ziggy={"url":"\/sitri-site-front","port":8765,"defaults":{},"routes":{"home":{"uri":"\/","methods":["GET","HEAD"]},"login":{"uri":"login","methods":["GET","HEAD"]},"password.request":{"uri":"forgot-password","methods":["GET","HEAD"]},"password.email":{"uri":"forgot-password","methods":["POST"]},"password.reset":{"uri":"reset-password\/{token}","methods":["GET","HEAD"],"parameters":["token"]},"password.store":{"uri":"reset-password","methods":["POST"]}}};(function(e,t){typeof exports==`object`&&typeof module<`u`?module.exports=t():typeof define==`function`&&define.amd?define([],t):(e=typeof globalThis<`u`?globalThis:e||self,e.route=t())})(this,function(){let e=String.prototype.replace,t=/%20/g,n={RFC1738:`RFC1738`,RFC3986:`RFC3986`},r={RFC1738:function(n){return e.call(n,t,`+`)},RFC3986:function(e){return String(e)}},i=n.RFC1738;n.RFC3986;var a=n.RFC3986;let o=Object.prototype.hasOwnProperty,s=Array.isArray,c=/* @__PURE__ */ new WeakMap,l=function(e,t){return c.set(e,t),e};function u(e){return c.has(e)}var d=function(e){return c.get(e)},f=function(e,t){c.set(e,t)};let p=(function(){let e=[];for(let t=0;t<256;++t)e.push(`%`+((t<16?`0`:``)+t.toString(16)).toUpperCase());return e})(),m=function(e){for(;e.length>1;){let t=e.pop(),n=t.obj[t.prop];if(s(n)){let e=[];for(let t=0;t<n.length;++t)n[t]!==void 0&&e.push(n[t]);t.obj[t.prop]=e}}},h=function(e,t){let n=t&&t.plainObjects?Object.create(null):{};for(let t=0;t<e.length;++t)e[t]!==void 0&&(n[t]=e[t]);return n},g=function e(t,n,r){if(!n)return t;if(typeof n!=`object`){if(s(t))t.push(n);else if(t&&typeof t==`object`){if(u(t)){var i=d(t)+1;t[i]=n,f(t,i)}else(r&&(r.plainObjects||r.allowPrototypes)||!o.call(Object.prototype,n))&&(t[n]=!0)}else return[t,n];return t}if(!t||typeof t!=`object`){if(u(n)){for(var a=Object.keys(n),c=r&&r.plainObjects?{__proto__:null,0:t}:{0:t},p=0;p<a.length;p++){var m=parseInt(a[p],10);c[m+1]=n[a[p]]}return l(c,d(n)+1)}return[t].concat(n)}let g=t;return s(t)&&!s(n)&&(g=h(t,r)),s(t)&&s(n)?(n.forEach(function(n,i){if(o.call(t,i)){let a=t[i];a&&typeof a==`object`&&n&&typeof n==`object`?t[i]=e(a,n,r):t.push(n)}else t[i]=n}),t):Object.keys(n).reduce(function(t,i){let a=n[i];if(o.call(t,i)&&(a=e(t[i],a,r)),i===`__proto__`?Object.defineProperty(t,i,{configurable:!0,enumerable:!0,value:a,writable:!0}):t[i]=a,u(n)&&!u(t)&&l(t,d(n)),u(t)){let e=parseInt(i,10);String(e)===i&&e>=0&&e>d(t)&&f(t,e)}return t},g)},_=function(e){let t=e.replace(/\+/g,` `);try{return decodeURIComponent(t)}catch(e){return t}},v=1024,y=function(e,t,n,r){if(e.length===0)return e;let a=e;typeof e==`symbol`?a=Symbol.prototype.toString.call(e):typeof e!=`string`&&(a=String(e));let o=``;for(let e=0;e<a.length;e+=v){let t=a.length>=v?a.slice(e,e+v):a;if(e+v<a.length){let n=t.charCodeAt(t.length-1);n>=55296&&n<=56319&&(t=t.slice(0,-1),--e)}let n=[];for(let e=0;e<t.length;++e){let a=t.charCodeAt(e);a===45||a===46||a===95||a===126||a>=48&&a<=57||a>=65&&a<=90||a>=97&&a<=122||r===i&&(a===40||a===41)?n[n.length]=t.charAt(e):a<128?n[n.length]=p[a]:a<2048?n[n.length]=p[192|a>>6]+p[128|a&63]:a<55296||a>=57344?n[n.length]=p[224|a>>12]+p[128|a>>6&63]+p[128|a&63]:(e+=1,a=65536+((a&1023)<<10|t.charCodeAt(e)&1023),n[n.length]=p[240|a>>18]+p[128|a>>12&63]+p[128|a>>6&63]+p[128|a&63])}o+=n.join(``)}return o},b=function(e){let t=[{obj:{o:e},prop:`o`}],n=/* @__PURE__ */ new WeakMap;for(let e=0;e<t.length;++e){let r=t[e],i=r.obj[r.prop],a=Object.keys(i);for(let e=0;e<a.length;++e){let r=a[e],o=i[r];typeof o==`object`&&o&&!n.has(o)&&(t.push({obj:i,prop:r}),n.set(o,!0))}}return m(t),e},x=function(e){return Object.prototype.toString.call(e)===`[object RegExp]`},S=function(e){return!e||typeof e!=`object`?!1:!!(e.constructor&&typeof e.constructor.isBuffer==`function`&&e.constructor.isBuffer(e))},C=function(e,t,n,r){if(u(e)){var i=d(e)+1;return e[i]=t,f(e,i),e}var a=[].concat(e,t);return a.length>n?l(h(a,{plainObjects:r}),a.length-1):a},w=function(e,t){if(s(e)){let n=[];for(let r=0;r<e.length;r+=1)n.push(t(e[r]));return n}return t(e)},T=Object.prototype.hasOwnProperty,E={brackets:function(e){return e+`[]`},comma:`comma`,indices:function(e,t){return e+`[`+t+`]`},repeat:function(e){return e}},D=Array.isArray,O=Array.prototype.push,k=function(e,t){O.apply(e,D(t)?t:[t])},A=Date.prototype.toISOString,j=a,M={addQueryPrefix:!1,allowDots:!1,allowEmptyArrays:!1,arrayFormat:`indices`,delimiter:`&`,encode:!0,encodeDotInKeys:!1,encoder:y,encodeValuesOnly:!1,format:j,formatter:r[j],indices:!1,serializeDate:function(e){return A.call(e)},skipNulls:!1,strictNullHandling:!1},N=function(e){return typeof e==`string`||typeof e==`number`||typeof e==`boolean`||typeof e==`symbol`||typeof e==`bigint`},P={},F=function(e,t,n,r,i,a,o,s,c,l,u,d,f,p,m,h,g){let _=e,v=g,y=0,b=!1;for(;(v=v.get(P))!==void 0&&!b;){let t=v.get(e);if(y+=1,t!==void 0){if(t===y)throw RangeError(`Cyclic object value`);b=!0}v.get(P)===void 0&&(y=0)}if(typeof l==`function`?_=l(t,_):_ instanceof Date?_=f(_):n===`comma`&&D(_)&&(_=w(_,function(e){return e instanceof Date?f(e):e})),_===null){if(a)return c&&!h?c(t,M.encoder,`key`,p):t;_=``}if(N(_)||S(_))return c?[m(h?t:c(t,M.encoder,`key`,p))+`=`+m(c(_,M.encoder,`value`,p))]:[m(t)+`=`+m(String(_))];let x=[];if(_===void 0)return x;let C;if(n===`comma`&&D(_))h&&c&&(_=w(_,function(e){return e==null?e:c(e)})),C=[{value:_.length>0?_.join(`,`)||null:void 0}];else if(D(l))C=l;else{let e=Object.keys(_);C=u?e.sort(u):e}let T=s?t.replace(/\./g,`%2E`):t,E=r&&D(_)&&_.length===1?T+`[]`:T;if(i&&D(_)&&_.length===0)return E+`[]`;for(let t=0;t<C.length;++t){let v=C[t],b=typeof v==`object`&&v.value!==void 0?v.value:_[v];if(o&&b===null)continue;let S=d&&s?v.replace(/\./g,`%2E`):v,w=D(_)?typeof n==`function`?n(E,S):E:E+(d?`.`+S:`[`+S+`]`);g.set(e,y);let T=/* @__PURE__ */ new WeakMap;T.set(P,g),k(x,F(b,w,n,r,i,a,o,s,n===`comma`&&h&&D(_)?null:c,l,u,d,f,p,m,h,T))}return x},I=function(e){if(!e)return M;if(e.allowEmptyArrays!==void 0&&typeof e.allowEmptyArrays!=`boolean`)throw TypeError("`allowEmptyArrays` option can only be `true` or `false`, when provided");if(e.encodeDotInKeys!==void 0&&typeof e.encodeDotInKeys!=`boolean`)throw TypeError("`encodeDotInKeys` option can only be `true` or `false`, when provided");if(e.encoder!==null&&e.encoder!==void 0&&typeof e.encoder!=`function`)throw TypeError(`Encoder has to be a function.`);let t=a;if(e.format!==void 0){if(!T.call(r,e.format))throw TypeError(`Unknown format option provided.`);t=e.format}let n=r[t],i=M.filter;(typeof e.filter==`function`||D(e.filter))&&(i=e.filter);let o;if(o=e.arrayFormat in E?e.arrayFormat:`indices`in e?e.indices?`indices`:`repeat`:M.arrayFormat,`commaRoundTrip`in e&&typeof e.commaRoundTrip!=`boolean`)throw TypeError("`commaRoundTrip` must be a boolean, or absent");let s=e.allowDots===void 0?e.encodeDotInKeys===!0||M.allowDots:!!e.allowDots;return{addQueryPrefix:typeof e.addQueryPrefix==`boolean`?e.addQueryPrefix:M.addQueryPrefix,allowDots:s,allowEmptyArrays:typeof e.allowEmptyArrays==`boolean`?!!e.allowEmptyArrays:M.allowEmptyArrays,arrayFormat:o,commaRoundTrip:e.commaRoundTrip,delimiter:e.delimiter===void 0?M.delimiter:e.delimiter,encode:typeof e.encode==`boolean`?e.encode:M.encode,encodeDotInKeys:typeof e.encodeDotInKeys==`boolean`?e.encodeDotInKeys:M.encodeDotInKeys,encoder:typeof e.encoder==`function`?e.encoder:M.encoder,encodeValuesOnly:typeof e.encodeValuesOnly==`boolean`?e.encodeValuesOnly:M.encodeValuesOnly,filter:i,format:t,formatter:n,serializeDate:typeof e.serializeDate==`function`?e.serializeDate:M.serializeDate,skipNulls:typeof e.skipNulls==`boolean`?e.skipNulls:M.skipNulls,sort:typeof e.sort==`function`?e.sort:null,strictNullHandling:typeof e.strictNullHandling==`boolean`?e.strictNullHandling:M.strictNullHandling}};function L(e,t){let n=e,r=I(t),i,a;typeof r.filter==`function`?(a=r.filter,n=a(``,n)):D(r.filter)&&(a=r.filter,i=a);let o=[];if(typeof n!=`object`||!n)return``;let s=E[r.arrayFormat],c=s===`comma`&&r.commaRoundTrip;i||(i=Object.keys(n)),r.sort&&i.sort(r.sort);let l=/* @__PURE__ */ new WeakMap;for(let e=0;e<i.length;++e){let t=i[e];r.skipNulls&&n[t]===null||k(o,F(n[t],t,s,c,r.allowEmptyArrays,r.strictNullHandling,r.skipNulls,r.encodeDotInKeys,r.encode?r.encoder:null,r.filter,r.sort,r.allowDots,r.serializeDate,r.format,r.formatter,r.encodeValuesOnly,l))}let u=o.join(r.delimiter),d=r.addQueryPrefix===!0?`?`:``;return u.length>0?d+u:``}let R=Object.prototype.hasOwnProperty,z=Array.isArray,B={allowDots:!1,allowEmptyArrays:!1,allowPrototypes:!1,allowSparse:!1,arrayLimit:20,comma:!1,decodeDotInKeys:!1,decoder:_,delimiter:`&`,depth:5,duplicates:`combine`,ignoreQueryPrefix:!1,parameterLimit:1e3,parseArrays:!0,plainObjects:!1,strictNullHandling:!1},V=function(e,t){return e&&typeof e==`string`&&t.comma&&e.indexOf(`,`)>-1?e.split(`,`):e},H=function(e,t){let n={__proto__:null},r=t.ignoreQueryPrefix?e.replace(/^\?/,``):e,i=t.parameterLimit===1/0?void 0:t.parameterLimit,a=r.split(t.delimiter,i),o=0;for(;o<a.length;++o){let e=a[o],r=e.indexOf(`]=`),i=r===-1?e.indexOf(`=`):r+1,s,c;i===-1?(s=t.decoder(e,B.decoder,`key`),c=t.strictNullHandling?null:``):(s=t.decoder(e.slice(0,i),B.decoder,`key`),c=w(V(e.slice(i+1),t),function(e){return t.decoder(e,B.decoder,`value`)})),e.indexOf(`[]=`)>-1&&(c=z(c)?[c]:c),t.comma&&z(c)&&c.length>t.arrayLimit&&(c=C([],c,t.arrayLimit,t.plainObjects));let l=R.call(n,s);l&&t.duplicates===`combine`?n[s]=C(n[s],c,t.arrayLimit,t.plainObjects):l&&t.duplicates!==`last`||(n[s]=c)}return n},U=function(e,t,n,r){let i=r?t:V(t,n);for(let t=e.length-1;t>=0;--t){let r,a=e[t];if(a===`[]`&&n.parseArrays)r=u(i)?i:n.allowEmptyArrays&&(i===``||n.strictNullHandling&&i===null)?[]:C([],i,n.arrayLimit,n.plainObjects);else{r=n.plainObjects?Object.create(null):{};let e=a.charAt(0)===`[`&&a.charAt(a.length-1)===`]`?a.slice(1,-1):a,t=n.decodeDotInKeys?e.replace(/%2E/g,`.`):e,o=parseInt(t,10),s=!isNaN(o)&&a!==t&&String(o)===t&&o>=0&&n.parseArrays;!n.parseArrays&&t===``?r={0:i}:s&&o<=n.arrayLimit?(r=[],r[o]=i):s?(r[o]=i,l(r,o)):t!==`__proto__`&&(r[t]=i)}i=r}return i},W=function(e,t,n,r){if(!e)return;let i=n.allowDots?e.replace(/\.([^.[]+)/g,`[$1]`):e,a=/(\[[^[\]]*])/,o=/(\[[^[\]]*])/g,s=n.depth>0&&a.exec(i),c=s?i.slice(0,s.index):i,l=[];if(c){if(!n.plainObjects&&R.call(Object.prototype,c)&&!n.allowPrototypes)return;l.push(c)}let u=0;for(;n.depth>0&&(s=o.exec(i))!==null&&u<n.depth;){if(u+=1,!n.plainObjects&&R.call(Object.prototype,s[1].slice(1,-1))&&!n.allowPrototypes)return;l.push(s[1])}return s&&l.push(`[`+i.slice(s.index)+`]`),U(l,t,n,r)},G=function(e){if(!e)return B;if(e.allowEmptyArrays!==void 0&&typeof e.allowEmptyArrays!=`boolean`)throw TypeError("`allowEmptyArrays` option can only be `true` or `false`, when provided");if(e.decodeDotInKeys!==void 0&&typeof e.decodeDotInKeys!=`boolean`)throw TypeError("`decodeDotInKeys` option can only be `true` or `false`, when provided");if(e.decoder!==null&&e.decoder!==void 0&&typeof e.decoder!=`function`)throw TypeError(`Decoder has to be a function.`);let t=e.duplicates===void 0?B.duplicates:e.duplicates;if(t!==`combine`&&t!==`first`&&t!==`last`)throw TypeError(`The duplicates option must be either combine, first, or last`);return{allowDots:e.allowDots===void 0?e.decodeDotInKeys===!0||B.allowDots:!!e.allowDots,allowEmptyArrays:typeof e.allowEmptyArrays==`boolean`?!!e.allowEmptyArrays:B.allowEmptyArrays,allowPrototypes:typeof e.allowPrototypes==`boolean`?e.allowPrototypes:B.allowPrototypes,allowSparse:typeof e.allowSparse==`boolean`?e.allowSparse:B.allowSparse,arrayLimit:typeof e.arrayLimit==`number`?e.arrayLimit:B.arrayLimit,comma:typeof e.comma==`boolean`?e.comma:B.comma,decodeDotInKeys:typeof e.decodeDotInKeys==`boolean`?e.decodeDotInKeys:B.decodeDotInKeys,decoder:typeof e.decoder==`function`?e.decoder:B.decoder,delimiter:typeof e.delimiter==`string`||x(e.delimiter)?e.delimiter:B.delimiter,depth:typeof e.depth==`number`||e.depth===!1?+e.depth:B.depth,duplicates:t,ignoreQueryPrefix:e.ignoreQueryPrefix===!0,parameterLimit:typeof e.parameterLimit==`number`?e.parameterLimit:B.parameterLimit,parseArrays:e.parseArrays!==!1,plainObjects:typeof e.plainObjects==`boolean`?e.plainObjects:B.plainObjects,strictNullHandling:typeof e.strictNullHandling==`boolean`?e.strictNullHandling:B.strictNullHandling}};function K(e,t){let n=G(t);if(e===``||e==null)return n.plainObjects?Object.create(null):{};let r=typeof e==`string`?H(e,n):e,i=n.plainObjects?Object.create(null):{},a=Object.keys(r);for(let t=0;t<a.length;++t){let o=a[t],s=W(o,r[o],n,typeof e==`string`);i=g(i,s,n)}return n.allowSparse===!0?i:b(i)}function q(e){return e.replace(/(%[0-9a-f]{2})+/gi,e=>{try{return decodeURIComponent(e)}catch(t){return e}})}var J=class{constructor(e,t,n){var r,i;this.name=e,this.definition=t,this.bindings=(r=t.bindings)==null?{}:r,this.wheres=(i=t.wheres)==null?{}:i,this.config=n}get template(){let e=`${this.origin}/${this.definition.uri}`.replace(/\/+$/,``);return e===``?`/`:e}get origin(){return this.config.absolute?this.definition.domain?`${this.config.url.match(/^\w+:\/\//)[0]}${this.definition.domain}${this.config.port?`:${this.config.port}`:``}`:this.config.url:``}get parameterSegments(){var e,t;return(e=(t=this.template.match(/{[^}?]+\??}/g))==null?void 0:t.map(e=>({name:e.replace(/{|\??}/g,``),required:!/\?}$/.test(e)})))==null?[]:e}matchesUrl(e){if(!this.definition.methods.includes(`GET`))return!1;let t=this.template.replace(/[.*+$()[\]]/g,`\\$&`).replace(/(\/?){([^}?]*)(\??)}/g,(e,t,n,r)=>{var i;let a=`(?<${n}>${((i=this.wheres[n])==null?void 0:i.replace(/(^\^)|(\$$)/g,``))||`[^/?]+`})`;return r?`(${t}${a})?`:`${t}${a}`}).replace(/^\w+:\/\//,``),[n,r]=e.replace(/^\w+:\/\//,``).split(`?`),i=RegExp(`^${t}/?$`).exec(n);if(!i)try{i=RegExp(`^${t}/?$`).exec(decodeURI(n))}catch(e){}if(i){for(let e in i.groups)typeof i.groups[e]==`string`&&(i.groups[e]=q(i.groups[e]));return{params:i.groups,query:K(r)}}return!1}compile(e){return this.parameterSegments.length?this.template.replace(/{([^}?]+)(\??)}/g,(t,n,r)=>{var i;if(!r&&[null,void 0].includes(e[n]))throw Error(`Ziggy error: '${n}' parameter is required for route '${this.name}'.`);if(this.wheres[n]){var a;if(!RegExp(`^${r?`(${this.wheres[n]})?`:this.wheres[n]}$`).test((a=e[n])==null?``:a))throw Error(`Ziggy error: '${n}' parameter '${e[n]}' does not match required format '${this.wheres[n]}' for route '${this.name}'.`)}return encodeURI((i=e[n])==null?``:i).replace(/%7C/g,`|`).replace(/%25/g,`%`).replace(/\$/g,`%24`)}).replace(this.config.absolute?/(\.[^/]+?)(\/\/)/:/(^)(\/\/)/,`$1/`).replace(/\/+$/,``):this.template}};function Y(e){"@babel/helpers - typeof";return Y=typeof Symbol==`function`&&typeof Symbol.iterator==`symbol`?function(e){return typeof e}:function(e){return e&&typeof Symbol==`function`&&e.constructor===Symbol&&e!==Symbol.prototype?`symbol`:typeof e},Y(e)}function X(e,t){if(Y(e)!=`object`||!e)return e;var n;if(typeof Symbol<`u`&&(n=e[Symbol.toPrimitive])!==void 0){var r=n.call(e,t||`default`);if(Y(r)!=`object`)return r;throw TypeError(`@@toPrimitive must return a primitive value.`)}return(t===`string`?String:Number)(e)}function Z(e){var t=X(e,`string`);return Y(t)==`symbol`?t:t+``}function ee(e,t,n){return(t=Z(t))in e?Object.defineProperty(e,t,{value:n,enumerable:!0,configurable:!0,writable:!0}):e[t]=n,e}function Q(e,t){var n=Object.keys(e);if(Object.getOwnPropertySymbols){var r=Object.getOwnPropertySymbols(e);t&&(r=r.filter(function(t){return Object.getOwnPropertyDescriptor(e,t).enumerable})),n.push.apply(n,r)}return n}function $(e){for(var t=1;t<arguments.length;t++){var n=arguments[t]==null?{}:arguments[t];t%2?Q(Object(n),!0).forEach(function(t){ee(e,t,n[t])}):Object.getOwnPropertyDescriptors?Object.defineProperties(e,Object.getOwnPropertyDescriptors(n)):Q(Object(n)).forEach(function(t){Object.defineProperty(e,t,Object.getOwnPropertyDescriptor(n,t))})}return e}var te=class extends String{constructor(e,t,n=!0,r){var i;if(super(),this._config=r==null?typeof Ziggy<`u`?Ziggy:(i=globalThis)==null?void 0:i.Ziggy:r,!this._config&&typeof document<`u`&&document.getElementById(`ziggy-routes-json`)&&(globalThis.Ziggy=JSON.parse(document.getElementById(`ziggy-routes-json`).textContent),this._config=globalThis.Ziggy),this._config=$($({},this._config),{},{absolute:n}),e){if(!this._config.routes[e])throw Error(`Ziggy error: route '${e}' is not in the route list.`);this._route=new J(e,this._config.routes[e],this._config),this._params=this._parse(t)}}toString(){let e=Object.keys(this._params).filter(e=>!this._route.parameterSegments.some(({name:t})=>t===e)).filter(e=>e!==`_query`).reduce((e,t)=>$($({},e),{},{[t]:this._params[t]}),{});return this._route.compile(this._params)+L($($({},e),this._params._query),{addQueryPrefix:!0,arrayFormat:`indices`,encodeValuesOnly:!0,skipNulls:!0,encoder:(e,t)=>typeof e==`boolean`?Number(e):t(e)})}_unresolve(e){e?this._config.absolute&&e.startsWith(`/`)&&(e=this._location().host+e):e=this._currentUrl();let t={},[n,r]=Object.entries(this._config.routes).find(([n,r])=>t=new J(n,r,this._config).matchesUrl(e))||[void 0,void 0];return $($({name:n},t),{},{route:r})}_currentUrl(){let{host:e,pathname:t,search:n}=this._location();return(this._config.absolute?e+t:t.replace(this._config.url.replace(/^\w*:\/\/[^/]+/,``),``).replace(/^\/+/,`/`))+n}current(e,t){let{name:n,params:r,query:i,route:a}=this._unresolve();if(!e)return n;let o=RegExp(`^${e.replace(/\./g,`\\.`).replace(/\*/g,`.*`)}$`).test(n);if([null,void 0].includes(t)||!o)return o;let s=new J(n,a,this._config);t=this._parse(t,s);let c=$($({},r),i);if(Object.values(t).every(e=>!e)&&!Object.values(c).some(e=>e!==void 0))return!0;let l=(e,t)=>Object.entries(e).every(([e,n])=>Array.isArray(n)&&Array.isArray(t[e])?n.every(n=>t[e].includes(n)||t[e].includes(q(String(n)))):typeof n==`object`&&typeof t[e]==`object`&&n!==null&&t[e]!==null?l(n,t[e]):t[e]==n||t[e]==q(String(n)));return l(t,c)}_location(){var e,t,n;let{host:r=``,pathname:i=``,search:a=``}=typeof window<`u`?window.location:{},o=typeof this._config.location==`string`?new URL(this._config.location):this._config.location;return{host:(e=o==null?void 0:o.host)==null?r:e,pathname:(t=o==null?void 0:o.pathname)==null?i:t,search:(n=o==null?void 0:o.search)==null?a:n}}get params(){let{params:e,query:t}=this._unresolve();return $($({},e),t)}get routeParams(){return this._unresolve().params}get queryParams(){return this._unresolve().query}has(e){return this._config.routes.hasOwnProperty(e)}_parse(e={},t=this._route){e!=null||(e={}),e=[`string`,`number`].includes(typeof e)?[e]:e;let n=t.parameterSegments.filter(({name:e})=>!this._config.defaults[e]);return Array.isArray(e)?e=e.reduce((e,t,r)=>n[r]?$($({},e),{},{[n[r].name]:t}):typeof t==`object`?$($({},e),t):$($({},e),{},{[t]:``}),{}):n.length===1&&!e.hasOwnProperty(n[0].name)&&(e.hasOwnProperty(Object.values(t.bindings)[0])||e.hasOwnProperty(`id`))&&(e={[n[0].name]:e}),$($({},this._defaults(t)),this._substituteBindings(e,t))}_defaults(e){return e.parameterSegments.filter(({name:e})=>this._config.defaults[e]).reduce((e,{name:t},n)=>$($({},e),{},{[t]:this._config.defaults[t]}),{})}_substituteBindings(e,{bindings:t,parameterSegments:n}){return Object.entries(e).reduce((e,[r,i])=>{if(!i||typeof i!=`object`||Array.isArray(i)||!n.some(({name:e})=>e===r))return $($({},e),{},{[r]:i});let a=i.hasOwnProperty(t[r])?t[r]:i.hasOwnProperty(`id`)?`id`:void 0;if(a===void 0)throw Error(`Ziggy error: object passed as '${r}' parameter is missing route model binding key '${t[r]}'.`);return $($({},e),{},{[r]:i[a]})},{})}valueOf(){return this.toString()}};function ne(e,t,n,r){let i=new te(e,t,n,r);return e?i.toString():i}return ne});</script>        <link rel="preload" as="style" href="/sitri-site-front/build/assets/public-BdJzyzk_.css" nonce="JtpxlATRVLYMUqXZuAOLpYsdR1S33DabMioJP6EV" /><link rel="modulepreload" as="script" href="/sitri-site-front/build/assets/app-CDWswHbD.js" nonce="JtpxlATRVLYMUqXZuAOLpYsdR1S33DabMioJP6EV" /><link rel="modulepreload" as="script" href="/sitri-site-front/build/assets/Show-P73QbWqm.js" nonce="JtpxlATRVLYMUqXZuAOLpYsdR1S33DabMioJP6EV" /><link rel="modulepreload" as="script" href="/sitri-site-front/build/assets/BookCover-Dh6CWFi-.js" nonce="JtpxlATRVLYMUqXZuAOLpYsdR1S33DabMioJP6EV" /><link rel="modulepreload" as="script" href="/sitri-site-front/build/assets/Breadcrumb-Df1n9FZw.js" nonce="JtpxlATRVLYMUqXZuAOLpYsdR1S33DabMioJP6EV" /><link rel="modulepreload" as="script" href="/sitri-site-front/build/assets/CtaBand-pbcku3wO.js" nonce="JtpxlATRVLYMUqXZuAOLpYsdR1S33DabMioJP6EV" /><link rel="modulepreload" as="script" href="/sitri-site-front/build/assets/PublicLayout-Dp3SgUmI.js" nonce="JtpxlATRVLYMUqXZuAOLpYsdR1S33DabMioJP6EV" /><link rel="modulepreload" as="script" href="/sitri-site-front/build/assets/focus-DpOJq382.js" nonce="JtpxlATRVLYMUqXZuAOLpYsdR1S33DabMioJP6EV" /><link rel="modulepreload" as="script" href="/sitri-site-front/build/assets/Paragraphs-DMwTCPLj.js" nonce="JtpxlATRVLYMUqXZuAOLpYsdR1S33DabMioJP6EV" /><link rel="stylesheet" href="/sitri-site-front/build/assets/public-BdJzyzk_.css" nonce="JtpxlATRVLYMUqXZuAOLpYsdR1S33DabMioJP6EV" /><script type="module" src="/sitri-site-front/build/assets/app-CDWswHbD.js" nonce="JtpxlATRVLYMUqXZuAOLpYsdR1S33DabMioJP6EV"></script><script type="module" src="/sitri-site-front/build/assets/Show-P73QbWqm.js" nonce="JtpxlATRVLYMUqXZuAOLpYsdR1S33DabMioJP6EV"></script>    <script nonce="JtpxlATRVLYMUqXZuAOLpYsdR1S33DabMioJP6EV" id="browser-logger-active">
+(function() {
+    const ENDPOINT = '/sitri-site-front/_boost/browser-logs';
+    const logQueue = [];
+    let flushTimeout = null;
+    const captureTypes = ["error","warning","info","log","debug","table"];
+
+    console.log('🔍 Browser logger active (MCP server detected). Posting to: ' + ENDPOINT);
+
+    // Store original console methods
+    const originalConsole = {
+        log: console.log,
+        debug: console.debug,
+        info: console.info,
+        error: console.error,
+        warn: console.warn,
+        table: console.table
+    };
+
+    // Walk own enumerable keys so JSON.stringify cannot auto-invoke a proxy fake toJSON (e.g. Livewire's `$wire`) and fire a real request.
+    function toSafeValue(value, seen) {
+        if (value === null || typeof value !== 'object') {
+            return value;
+        }
+        if (value instanceof Error) {
+            return { name: value.name, message: value.message, stack: value.stack };
+        }
+        // Date has no own enumerable keys, so the walk below would collapse it to {}.
+        if (value instanceof Date) {
+            return value.toISOString();
+        }
+        if (seen.has(value)) {
+            return '[Circular]';
+        }
+        seen.add(value);
+        if (Array.isArray(value)) {
+            return value.map((item) => toSafeValue(item, seen));
+        }
+        const plain = {};
+        for (const key of Object.keys(value)) {
+            if (key === 'toJSON') continue;
+            try {
+                plain[key] = toSafeValue(value[key], seen);
+            } catch (e) {
+                plain[key] = '[Unreadable]';
+            }
+        }
+        return plain;
+    }
+
+    // Helper to safely stringify values
+    function safeStringify(obj) {
+        return JSON.stringify(toSafeValue(obj, new WeakSet()));
+    }
+
+    // Normalize log type for consistency (e.g., 'warn' to 'warning')
+    function normalizeType(type) {
+        return type === 'warn' ? 'warning' : type;
+    }
+
+    // Determine if a log type should be captured based on configured levels
+    function shouldCapture(type) {
+        return captureTypes.includes(normalizeType(type));
+    }
+
+    // Batch and send logs
+    function flushLogs() {
+        if (logQueue.length === 0) return;
+
+        const batch = logQueue.splice(0, logQueue.length);
+
+        fetch(ENDPOINT, {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+                'X-Requested-With': 'XMLHttpRequest'
+            },
+            body: JSON.stringify({ logs: batch })
+        }).catch(err => {
+            // Silently fail to avoid infinite loops
+            originalConsole.error('Failed to send logs:', err);
+        });
+    }
+
+    // Debounced flush (100ms)
+    function scheduleFlush() {
+        if (flushTimeout) clearTimeout(flushTimeout);
+        flushTimeout = setTimeout(flushLogs, 100);
+    }
+
+    // Intercept console methods
+    ['log', 'debug', 'info', 'error', 'warn', 'table'].forEach(method => {
+        console[method] = function(...args) {
+            // Call original method
+            originalConsole[method].apply(console, args);
+
+            // Capture log data
+            try {
+                if (!shouldCapture(method)) {
+                    return;
+                }
+
+                logQueue.push({
+                    type: method,
+                    timestamp: new Date().toISOString(),
+                    data: args.map(arg => {
+                        try {
+                            return typeof arg === 'object' ? JSON.parse(safeStringify(arg)) : arg;
+                        } catch (e) {
+                            return String(arg);
+                        }
+                    }),
+                    url: window.location.href,
+                    userAgent: navigator.userAgent
+                });
+
+                scheduleFlush();
+            } catch (e) {
+                // Fail silently
+            }
+        };
+    });
+
+    // Global error handlers for uncaught errors
+    const originalOnError = window.onerror;
+    window.onerror = function boostErrorHandler(errorMsg, url, lineNumber, colNumber, error) {
+        try {
+            if (shouldCapture('error')) {
+                logQueue.push({
+                    type: 'uncaught_error',
+                    timestamp: new Date().toISOString(),
+                    data: [{
+                        message: errorMsg,
+                        filename: url,
+                        lineno: lineNumber,
+                        colno: colNumber,
+                        error: error ? {
+                            name: error.name,
+                            message: error.message,
+                            stack: error.stack
+                        } : null
+                    }],
+                    url: window.location.href,
+                    userAgent: navigator.userAgent
+                });
+
+                scheduleFlush();
+            }
+
+        } catch (e) {
+            // Fail silently
+        }
+
+        // Call original handler if it exists
+        if (originalOnError && typeof originalOnError === 'function') {
+            return originalOnError(errorMsg, url, lineNumber, colNumber, error);
+        }
+
+        // Let the error continue to propagate
+        return false;
+    }
+    window.addEventListener('error', (event) => {
+        try {
+            if (!shouldCapture('error')) {
+                return false;
+            }
+
+            logQueue.push({
+                type: 'window_error',
+                timestamp: new Date().toISOString(),
+                data: [{
+                    message: event.message,
+                    filename: event.filename,
+                    lineno: event.lineno,
+                    colno: event.colno,
+                    error: event.error ? {
+                        name: event.error.name,
+                        message: event.error.message,
+                        stack: event.error.stack
+                    } : null
+                }],
+                url: window.location.href,
+                userAgent: navigator.userAgent
+            });
+
+            scheduleFlush();
+        } catch (e) {
+            // Fail silently
+        }
+
+        // Let the error continue to propagate
+        return false;
+    });
+    window.addEventListener('unhandledrejection', (event) => {
+        try {
+            if (!shouldCapture('error')) {
+                return false;
+            }
+
+            logQueue.push({
+                type: 'error',
+                timestamp: new Date().toISOString(),
+                data: [{
+                    message: 'Unhandled Promise Rejection',
+                    reason: toSafeValue(event.reason, new WeakSet())
+                }],
+                url: window.location.href,
+                userAgent: navigator.userAgent
+            });
+
+            scheduleFlush();
+        } catch (e) {
+            // Fail silently
+        }
+
+        // Let the rejection continue to propagate
+        return false;
+    });
+
+    // Flush on page unload
+    window.addEventListener('beforeunload', () => {
+        if (logQueue.length > 0) {
+            navigator.sendBeacon(ENDPOINT, JSON.stringify({ logs: logQueue }));
+        }
+    });
+})();
+</script>
+</head>
+    <body class="font-sans antialiased">
+        <script data-page="app" type="application/json">{"component":"Public\/Downloads\/Show","props":{"errors":{},"auth":{"user":null},"flash":{"status":null},"inbox":null,"logo":"\/sitri-site-front\/images\/brand\/provisoire\/logo-horizontal.webp","site":{"logo":"\/sitri-site-front\/images\/brand\/provisoire\/logo-horizontal.webp","logo_size":[618,144],"logo_light":"\/sitri-site-front\/images\/brand\/provisoire\/logo-horizontal-blanc.webp","logo_needs_background":false,"favicon":"\/sitri-site-front\/images\/brand\/provisoire\/favicon.png","touch_icon":"\/sitri-site-front\/images\/brand\/provisoire\/touch-icon.png","consent":{"ga4":null,"pixel":null,"categories":[{"key":"tiers","label":"Contenus tiers","description":"Vid\u00e9os YouTube et Facebook, carte Google Maps."}]},"banner":{"title":"Vos cookies","text":"Le site utilise des cookies n\u00e9cessaires \u00e0 son fonctionnement. D'autres, facultatifs, ne sont d\u00e9pos\u00e9s qu'avec votre accord."},"cookies_href":"\/gerer-les-cookies","contact_card":{"title":"Parlons de votre projet","text":"D\u00e9crivez les travaux et le lieu : photos et plans sont les bienvenus."},"menu_help":{"title":"Vous ne savez pas quelle prestation choisir ?","text":"D\u00e9crivez-nous votre besoin, nous vous orientons."},"name":"BATIVIA.Sarl","full_name":"Soci\u00e9t\u00e9 de B\u00e2timent, Travaux et Installations Industrielles","capital":"1 000 000 FCFA","legal_form":"SARL","city":"San Pedro","areas":["San Pedro","Abidjan","Yamoussoukro"],"address":"","email":"","hours":"","country_code":"CI","phone":"+225 07 59 16 30 16","phone_href":"tel:+2250759163016","whatsapp_href":"https:\/\/wa.me\/2250759163016?text=Bonjour%20BATIVIA.Sarl%2C%0AJe%20souhaite%20un%20devis%20pour%20%3A%0APrestation%20%3A%0ALieu%20du%20chantier%20%3A","home_href":"\/","quote_href":"\/contact?type=devis","services_href":"\/prestations","nav":[{"label":"Accueil","href":"\/"},{"label":"\u00c0 propos","href":"\/a-propos"},{"label":"Prestations","href":"\/prestations"},{"label":"Galerie","href":"\/galerie"},{"label":"Contact","href":"\/contact"}],"footer_links":[{"label":"FAQ","href":"\/faq"},{"label":"T\u00e9l\u00e9chargements","href":"\/telechargements"}],"legal":[{"label":"Mentions l\u00e9gales","href":"\/mentions-legales"},{"label":"Politique de confidentialit\u00e9","href":"\/politique-de-confidentialite"},{"label":"G\u00e9rer les cookies","href":"\/gerer-les-cookies"}],"domains":[{"name":"BTP & Construction","summary":"Construction neuve, r\u00e9novation urbaine et industrielle, am\u00e9nagement int\u00e9rieur, VRD et travaux publics.","services":[{"name":"Construction neuve","href":"\/prestations\/btp-construction\/construction-neuve"},{"name":"R\u00e9novation urbaine","href":"\/prestations\/btp-construction\/renovation-urbaine"},{"name":"R\u00e9novation industrielle","href":"\/prestations\/btp-construction\/renovation-industrielle"},{"name":"Am\u00e9nagement int\u00e9rieur","href":"\/prestations\/btp-construction\/amenagement-interieur"},{"name":"VRD et Travaux publics","href":"\/prestations\/btp-construction\/vrd-et-travaux-publics"}],"href":"\/prestations\/btp-construction"},{"name":"Installations techniques","summary":"Installations techniques du b\u00e2timent, maintenance, \u00e9tude et suivi de chantier.","services":[{"name":"Installations techniques","href":"\/prestations\/installations-techniques\/installations-techniques"},{"name":"Maintenance BTP","href":"\/prestations\/installations-techniques\/maintenance-btp"},{"name":"\u00c9tude et suivi de chantier","href":"\/prestations\/installations-techniques\/etude-et-suivi-de-chantier"}],"href":"\/prestations\/installations-techniques"},{"name":"Industriel","summary":"M\u00e9canique industrielle, \u00e9lectricit\u00e9 industrielle, soudure et chaudronnerie.","services":[{"name":"M\u00e9canique industrielle","href":"\/prestations\/industriel\/mecanique-industrielle"},{"name":"\u00c9lectricit\u00e9 industrielle","href":"\/prestations\/industriel\/electricite-industrielle"},{"name":"Soudure \/ Chaudronnerie","href":"\/prestations\/industriel\/soudure-chaudronnerie"}],"href":"\/prestations\/industriel"}],"social":[],"credit":{"name":"Soumah Ibrahim Michot","url":"https:\/\/www.soumahibrahim.com"},"year":2026},"popup":null,"maintenance_notice":false,"content":{"intro":{"label":"T\u00e9l\u00e9chargements","title":"Nos documents \u00e0 t\u00e9l\u00e9charger","text":"Des rep\u00e8res pratiques pour pr\u00e9parer votre projet avant de nous contacter.","photo":{"src":"\/sitri-site-front\/uploads\/pages\/demo-plans-copie1.webp","srcset":"\/sitri-site-front\/uploads\/pages\/demo-plans-copie1-400.webp 400w, \/uploads\/pages\/demo-plans-copie1-800.webp 800w, \/uploads\/pages\/demo-plans-copie1.webp 1600w","alt":"Deux techniciens \u00e9tudiant un plan de chantier"},"button_label":null,"button_url":null},"detail":{"label":"Dans ce document","title":"Ce que vous allez y trouver","text":null,"photo":null,"button_label":null,"button_url":null},"audience":{"label":"Pour qui","title":"Ce document est fait pour vous si\u2026","text":null,"photo":null,"button_label":null,"button_url":null},"form":{"label":null,"title":"Recevez le document gratuitement","text":"Remplissez ces quatre champs : le t\u00e9l\u00e9chargement d\u00e9marre juste apr\u00e8s.","photo":null,"button_label":"T\u00e9l\u00e9charger gratuitement","button_url":null},"thanks":{"label":null,"title":"Votre t\u00e9l\u00e9chargement commence","text":"Merci. Une question sur ce document ou sur votre projet ? \u00c9crivez-nous sur WhatsApp.","photo":null,"button_label":null,"button_url":null}},"shared":{"promises":[{"label":null,"title":"Trois m\u00e9tiers r\u00e9unis","text":"B\u00e2timent, installations techniques et industrie.","photo":null,"button_label":null,"button_url":null},{"label":null,"title":"\u00c9tude avant travaux","text":"Plans, m\u00e9tr\u00e9 et devis pour savoir ce qui sera fait.","photo":null,"button_label":null,"button_url":null},{"label":null,"title":"Suivi jusqu\u2019\u00e0 la r\u00e9ception","text":"L\u2019avancement est suivi jusqu\u2019\u00e0 l\u2019examen final.","photo":null,"button_label":null,"button_url":null},{"label":null,"title":"Plusieurs villes","text":"Bas\u00e9s \u00e0 San Pedro, \u00e0 Abidjan, Yamoussoukro et ailleurs.","photo":null,"button_label":null,"button_url":null}],"method":{"label":"Comment \u00e7a se passe","title":"De votre demande \u00e0 la r\u00e9ception","text":"Quatre \u00e9tapes claires pour savoir \u00e0 tout moment o\u00f9 en est votre projet.","photo":null,"button_label":null,"button_url":null},"steps":[{"label":null,"title":"Votre demande","text":"D\u00e9crivez les travaux et le lieu du chantier ou du site. Photos et plans sont les bienvenus.","photo":null,"button_label":null,"button_url":null},{"label":null,"title":"\u00c9tude du besoin","text":"Nous faisons le point avec vous, examinons le site si n\u00e9cessaire et pr\u00e9parons le devis.","photo":null,"button_label":null,"button_url":null},{"label":null,"title":"R\u00e9alisation","text":"Les travaux sont organis\u00e9s avec vous : acc\u00e8s, s\u00e9curit\u00e9, ordre des op\u00e9rations.","photo":null,"button_label":null,"button_url":null},{"label":null,"title":"R\u00e9ception","text":"L\u2019ouvrage est examin\u00e9 ensemble ; les points \u00e0 reprendre sont not\u00e9s puis trait\u00e9s.","photo":null,"button_label":null,"button_url":null}],"area_head":{"label":null,"title":"Si\u00e8ge de l\u2019entreprise","text":null,"photo":null,"button_label":null,"button_url":null},"area_city":{"label":null,"title":"Interventions sur chantier et sur site","text":null,"photo":null,"button_label":null,"button_url":null},"area_other":{"label":null,"title":"Et d\u2019autres villes","text":"Indiquez-nous o\u00f9 se trouve votre chantier","photo":null,"button_label":null,"button_url":null},"contact_card":{"label":null,"title":"Parlons de votre projet","text":"D\u00e9crivez les travaux et le lieu : photos et plans sont les bienvenus.","photo":null,"button_label":null,"button_url":null},"menu_help":{"label":null,"title":"Vous ne savez pas quelle prestation choisir ?","text":"D\u00e9crivez-nous votre besoin, nous vous orientons.","photo":null,"button_label":null,"button_url":null},"band":{"label":"Passons \u00e0 votre projet","title":"Parlez-nous de votre chantier","text":"Indiquez les travaux souhait\u00e9s et le lieu. Vous pouvez joindre des photos ou des plans \u00e0 votre demande de devis.","photo":{"src":"\/sitri-site-front\/uploads\/pages\/demo-fondations.webp","srcset":"\/sitri-site-front\/uploads\/pages\/demo-fondations-400.webp 400w, \/uploads\/pages\/demo-fondations-800.webp 800w, \/uploads\/pages\/demo-fondations.webp 1600w","alt":"Fouille blind\u00e9e d\u2019un chantier de travaux publics en ville"},"button_label":null,"button_url":null}},"ebook":{"title":"Pr\u00e9parer son chantier","subtitle":"Six rep\u00e8res pour construire, r\u00e9nover ou entretenir, et demander un devis pr\u00e9cis.","href":"\/telechargements\/preparer-son-chantier","cover":{"src":"\/sitri-site-front\/images\/brand\/provisoire\/couverture-guide.webp","srcset":"\/sitri-site-front\/images\/brand\/provisoire\/couverture-guide-400.webp 400w, \/images\/brand\/provisoire\/couverture-guide-800.webp 800w, \/images\/brand\/provisoire\/couverture-guide.webp 1600w","alt":"Couverture du guide \u00ab Pr\u00e9parer son chantier \u00bb"},"meta":"PDF \u00b7 9 pages \u00b7 1,0 Mo","description":"Un chantier se joue souvent avant le premier coup de pelle : un besoin mal d\u00e9crit, des documents manquants ou un devis lu trop vite co\u00fbtent du temps.\n\nCe document rassemble des rep\u00e8res simples \u00e0 suivre avant, pendant et apr\u00e8s des travaux, avec des pages pour vos notes. Il ne remplace ni une \u00e9tude ni un devis : il vous aide \u00e0 les pr\u00e9parer.","highlights":[{"title":"D\u00e9finir votre besoin","text":"Dire \u00e0 quoi l\u2019ouvrage doit servir et fixer vos priorit\u00e9s."},{"title":"Rassembler les documents","text":"Plans, photos, dimensions et rapports utiles."},{"title":"D\u00e9crire l\u2019existant","text":"D\u00e9sordres, \u00e2ge des installations, travaux d\u00e9j\u00e0 faits."},{"title":"Organiser le chantier","text":"Acc\u00e8s, horaires, coupures et zones \u00e0 prot\u00e9ger."},{"title":"Comprendre le devis","text":"Les postes \u00e0 v\u00e9rifier avant d\u2019accepter."},{"title":"R\u00e9ceptionner les travaux","text":"Examiner l\u2019ouvrage et noter les r\u00e9serves."}],"audience":["Vous pr\u00e9parez la construction ou l\u2019agrandissement d\u2019un logement","Vous voulez r\u00e9nover un immeuble, des bureaux ou un commerce","Vous suivez l\u2019entretien d\u2019un atelier ou d\u2019un site industriel","Vous allez demander un devis et voulez qu\u2019il soit pr\u00e9cis"]},"breadcrumb":[{"label":"Accueil","href":"\/"},{"label":"T\u00e9l\u00e9chargements","href":"\/telechargements"},{"label":"Pr\u00e9parer son chantier","href":null}],"actions":{"submit":"\/telechargements\/preparer-son-chantier","privacy":"\/politique-de-confidentialite"},"token":"eyJpdiI6InQwc2d6UTVaZ2UxcThLK2FIZ1l4c3c9PSIsInZhbHVlIjoibjVTUEZ2TElvNld6N1JrWG9MRlN3Zz09IiwibWFjIjoiZTRlMjhkM2M0ZWZkMjEzN2MwYzNkMDNhNmE3NjY0ZTIxYTdjODZiOWE1NTQ0MjBiODI3YjllMmZiNTQ2MjQzMSIsInRhZyI6IiJ9","notice":null,"seo":{"title":"Pr\u00e9parer son chantier - BATIVIA.Sarl","description":"Six rep\u00e8res pour construire, r\u00e9nover ou entretenir, et demander un devis pr\u00e9cis.","canonical":"\/sitri-site-front\/telechargements\/preparer-son-chantier","image":"\/sitri-site-front\/images\/brand\/provisoire\/couverture-guide.webp","robots":"index,follow","jsonld":{"@context":"https:\/\/schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"\/sitri-site-front"},{"@type":"ListItem","position":2,"name":"T\u00e9l\u00e9chargements","item":"\/sitri-site-front\/telechargements"},{"@type":"ListItem","position":3,"name":"Pr\u00e9parer son chantier","item":"\/sitri-site-front\/telechargements\/preparer-son-chantier"}]}]}}},"url":"\/telechargements\/preparer-son-chantier","version":"site:ed0f48421f74fb56d42ad19d61d6e84c","sharedProps":["errors","auth","flash","inbox","logo","site","popup","maintenance_notice"]}</script>
+        <div id="app">
+            
+                            <div class="repli">
+    
+    <header>
+        <a href="/sitri-site-front/"><img src="/sitri-site-front/images/brand/provisoire/logo-horizontal.webp" alt="BATIVIA.Sarl, accueil" width="618" height="144"></a>
+        <nav aria-label="Menu principal">
+            <ul>
+                                    <li><a href="/sitri-site-front/">Accueil</a></li>
+                                    <li><a href="/sitri-site-front/a-propos">À propos</a></li>
+                                    <li><a href="/sitri-site-front/prestations">Prestations</a></li>
+                                    <li><a href="/sitri-site-front/galerie">Galerie</a></li>
+                                    <li><a href="/sitri-site-front/contact">Contact</a></li>
+                            </ul>
+        </nav>
+    </header>
+
+    <main id="contenu">
+        <nav aria-label="Fil d’Ariane" class="fil">
+    <ol>
+                    <li>
+                                    <a href="/sitri-site-front/">Accueil</a>
+                            </li>
+                    <li>
+                                    <a href="/sitri-site-front/telechargements">Téléchargements</a>
+                            </li>
+                    <li>
+                                    <span aria-current="page">Préparer son chantier</span>
+                            </li>
+            </ol>
+</nav>
+    <h1>Préparer son chantier</h1>
+            <p>Six repères pour construire, rénover ou entretenir, et demander un devis précis.</p>
+        <p>PDF · 9 pages · 1,0 Mo</p>
+            <img src="/sitri-site-front/images/brand/provisoire/couverture-guide.webp" alt="Couverture du guide « Préparer son chantier »" width="400">
+                <p>Un chantier se joue souvent avant le premier coup de pelle : un besoin mal décrit, des documents manquants ou un devis lu trop vite coûtent du temps.
+
+Ce document rassemble des repères simples à suivre avant, pendant et après des travaux, avec des pages pour vos notes. Il ne remplace ni une étude ni un devis : il vous aide à les préparer.</p>
+                <h2>Ce que vous allez y trouver</h2>
+        <ul>
+                            <li><strong>Définir votre besoin</strong> : Dire à quoi l’ouvrage doit servir et fixer vos priorités.</li>
+                            <li><strong>Rassembler les documents</strong> : Plans, photos, dimensions et rapports utiles.</li>
+                            <li><strong>Décrire l’existant</strong> : Désordres, âge des installations, travaux déjà faits.</li>
+                            <li><strong>Organiser le chantier</strong> : Accès, horaires, coupures et zones à protéger.</li>
+                            <li><strong>Comprendre le devis</strong> : Les postes à vérifier avant d’accepter.</li>
+                            <li><strong>Réceptionner les travaux</strong> : Examiner l’ouvrage et noter les réserves.</li>
+                    </ul>
+                <h2>Ce document est fait pour vous si…</h2>
+        <ul>
+                            <li>Vous préparez la construction ou l’agrandissement d’un logement</li>
+                            <li>Vous voulez rénover un immeuble, des bureaux ou un commerce</li>
+                            <li>Vous suivez l’entretien d’un atelier ou d’un site industriel</li>
+                            <li>Vous allez demander un devis et voulez qu’il soit précis</li>
+                    </ul>
+        <p>Activez JavaScript pour remplir le formulaire de téléchargement, ou demandez-nous le document sur WhatsApp.</p>
+    <section>
+                    <p>Comment ça se passe</p>
+                            <h2>De votre demande à la réception</h2>
+                            <p>Quatre étapes claires pour savoir à tout moment où en est votre projet.</p>
+                            </section>
+    <ol>
+                    <li><strong>Votre demande</strong> : Décrivez les travaux et le lieu du chantier ou du site. Photos et plans sont les bienvenus.</li>
+                    <li><strong>Étude du besoin</strong> : Nous faisons le point avec vous, examinons le site si nécessaire et préparons le devis.</li>
+                    <li><strong>Réalisation</strong> : Les travaux sont organisés avec vous : accès, sécurité, ordre des opérations.</li>
+                    <li><strong>Réception</strong> : L’ouvrage est examiné ensemble ; les points à reprendre sont notés puis traités.</li>
+            </ol>
+<section>
+                    <p>Passons à votre projet</p>
+                            <h2>Parlez-nous de votre chantier</h2>
+                            <p>Indiquez les travaux souhaités et le lieu. Vous pouvez joindre des photos ou des plans à votre demande de devis.</p>
+                <figure>
+        <img src="/sitri-site-front/uploads/pages/demo-fondations.webp" srcset="/sitri-site-front/uploads/pages/demo-fondations-400.webp 400w, /sitri-site-front/uploads/pages/demo-fondations-800.webp 800w, /sitri-site-front/uploads/pages/demo-fondations.webp 1600w" sizes="(min-width: 52rem) 50rem, 100vw" alt="Fouille blindée d’un chantier de travaux publics en ville" width="1200" height="800" loading="lazy">
+    </figure>
+            </section>
+
+        <p>
+            <a href="/sitri-site-front/contact?type=devis">Demander un devis</a> ·
+            <a href="tel:+2250759163016" data-track="phone">Appeler le +225 07 59 16 30 16</a> ·
+            <a href="https://wa.me/2250759163016?text=Bonjour%20BATIVIA.Sarl%2C%0AJe%20souhaite%20un%20devis%20pour%20%3A%0APrestation%20%3A%0ALieu%20du%20chantier%20%3A" target="_blank" rel="noopener" data-track="whatsapp">Écrire sur WhatsApp</a>
+        </p>
+    </main>
+
+    <footer>
+        <p>Société de Bâtiment, Travaux et Installations Industrielles · SARL  au capital de 1 000 000 FCFA</p>
+        <p>San Pedro, Côte d’Ivoire · +225 07 59 16 30 16</p>
+                    <p>Interventions à Abidjan, Yamoussoukro et dans d’autres villes.</p>
+                                            <nav aria-label="BTP &amp; Construction">
+                <ul>
+                    <li><a href="/sitri-site-front/prestations/btp-construction">BTP &amp; Construction</a></li>
+                                            <li><a href="/sitri-site-front/prestations/btp-construction/construction-neuve">Construction neuve</a></li>
+                                            <li><a href="/sitri-site-front/prestations/btp-construction/renovation-urbaine">Rénovation urbaine</a></li>
+                                            <li><a href="/sitri-site-front/prestations/btp-construction/renovation-industrielle">Rénovation industrielle</a></li>
+                                            <li><a href="/sitri-site-front/prestations/btp-construction/amenagement-interieur">Aménagement intérieur</a></li>
+                                            <li><a href="/sitri-site-front/prestations/btp-construction/vrd-et-travaux-publics">VRD et Travaux publics</a></li>
+                                    </ul>
+            </nav>
+                    <nav aria-label="Installations techniques">
+                <ul>
+                    <li><a href="/sitri-site-front/prestations/installations-techniques">Installations techniques</a></li>
+                                            <li><a href="/sitri-site-front/prestations/installations-techniques/installations-techniques">Installations techniques</a></li>
+                                            <li><a href="/sitri-site-front/prestations/installations-techniques/maintenance-btp">Maintenance BTP</a></li>
+                                            <li><a href="/sitri-site-front/prestations/installations-techniques/etude-et-suivi-de-chantier">Étude et suivi de chantier</a></li>
+                                    </ul>
+            </nav>
+                    <nav aria-label="Industriel">
+                <ul>
+                    <li><a href="/sitri-site-front/prestations/industriel">Industriel</a></li>
+                                            <li><a href="/sitri-site-front/prestations/industriel/mecanique-industrielle">Mécanique industrielle</a></li>
+                                            <li><a href="/sitri-site-front/prestations/industriel/electricite-industrielle">Électricité industrielle</a></li>
+                                            <li><a href="/sitri-site-front/prestations/industriel/soudure-chaudronnerie">Soudure / Chaudronnerie</a></li>
+                                    </ul>
+            </nav>
+                <nav aria-label="Informations légales">
+            <ul>
+                                    <li><a href="/sitri-site-front/faq">FAQ</a></li>
+                                    <li><a href="/sitri-site-front/telechargements">Téléchargements</a></li>
+                                    <li><a href="/sitri-site-front/mentions-legales">Mentions légales</a></li>
+                                    <li><a href="/sitri-site-front/politique-de-confidentialite">Politique de confidentialité</a></li>
+                                    <li><a href="/sitri-site-front/gerer-les-cookies">Gérer les cookies</a></li>
+                            </ul>
+        </nav>
+                    <p>Site conçu par <a href="https://www.soumahibrahim.com" target="_blank" rel="noopener">Soumah Ibrahim Michot</a></p>
+            </footer>
+</div>
+                    </div>
+    </body>
+</html>

@@ -1,0 +1,10 @@
+User-agent: *
+Disallow: /admin
+Disallow: /dashboard
+Disallow: /profile
+Disallow: /login
+Disallow: /forgot-password
+Disallow: /reset-password
+Disallow: /confirm-password
+
+Sitemap: http://127.0.0.1:8765/sitemap.xml

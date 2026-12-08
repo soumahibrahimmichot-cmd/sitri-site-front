@@ -1,0 +1,1 @@
+import{_ as e,w as t}from"./app-CDWswHbD.js";import{t as n}from"./_plugin-vue_export-helper-BDNMzG2s.js";var r={},i=[`src`];function a(n,r){return t(),e(`img`,{src:n.$page.props.logo,alt:`SITRI.Sarl`},null,8,i)}var o=n(r,[[`render`,a]]);export{o as t};
